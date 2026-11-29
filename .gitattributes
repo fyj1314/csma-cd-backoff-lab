@@ -1,0 +1,8 @@
+# 统一换行，避免 Windows/Linux 协作时整文件 diff
+* text=auto eol=lf
+
+# 二进制，不做换行转换、不做文本 diff
+*.png binary
+*.docx binary
+*.xlsx binary
+*.pdf binary
